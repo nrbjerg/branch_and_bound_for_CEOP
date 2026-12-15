@@ -1,0 +1,6 @@
+numpy<2
+numba
+scipy
+matplotlib
+gurobipy
+tqdm
